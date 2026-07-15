@@ -461,18 +461,6 @@ Please keep PRs focused, and include tests or example scenarios where applicable
 
 ---
 
-## 📋 Code of Conduct
-
-Be respectful, constructive, and welcoming. Harassment or discrimination of any kind will not be tolerated.
-
----
-
-## 📜 License
-
-License details are not yet specified for this project. If you intend to reuse PathPilot's code, please check with the repository owner or add a `LICENSE` file to the repo.
-
----
-
 ## 🙏 Acknowledgements
 
 - The open-source communities behind React, Vite, TailwindCSS, Node.js, and Express
